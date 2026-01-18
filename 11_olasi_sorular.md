@@ -134,12 +134,16 @@
 <details>
 <summary>Cevap</summary>
 
+> **Not:** Bu ayrım modern teorik tanımdır. Tarihsel olarak besteciler terimleri birbirinin yerine kullanmıştır.
+
 | Özellik | Passacaglia | Chaconne |
 |---------|-------------|----------|
 | **Sabit olan** | Bas hattı (melodi) | Armonik şema (akorlar) |
 | **Değişen** | Üst sesler | Melodi, ritim, doku |
 | **Odak** | Bas melodisi | Akor ilerleyişi |
 | **Örnek** | Bach Passacaglia c-moll | Bach Chaconne d-moll |
+
+**Ortak:** Her ikisi de 3 zamanlı, varyasyon formudur.
 </details>
 
 ---

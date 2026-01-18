@@ -253,6 +253,8 @@ A    ║║║    TRİO    ║║║    A
 
 ### Passacaglia vs Chaconne
 
+> **Önemli Not:** Tarihsel olarak besteciler bu iki terimi birbirinin yerine kullanmıştır. Aşağıdaki ayrım **modern teorik tanımdır** ve kesin bir tarihsel ayrım değildir.
+
 | Özellik | Passacaglia | Chaconne |
 |---------|-------------|----------|
 | **Sabit olan** | Bas hattı (melodi) | Armonik şema (akorlar) |
@@ -260,6 +262,8 @@ A    ║║║    TRİO    ║║║    A
 | **Karakter** | Ciddi, ağırbaşlı | Daha esnek |
 | **Köken** | İspanya/İtalya | İspanya |
 | **Örnek** | Bach Passacaglia c-moll | Bach Chaconne d-moll |
+
+**Ortak Özellikler:** Her ikisi de genellikle 3 zamanlı, ikinci vuruşta başlar ve 4 ölçülük tema kullanır.
 
 ---
 

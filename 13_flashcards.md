@@ -63,8 +63,8 @@
 
 | # | Ön Yüz | Arka Yüz |
 |:-:|--------|----------|
-| 29 | Passacaglia'da ne sabit? | Bas hattı (melodi) |
-| 30 | Chaconne'da ne sabit? | Armonik şema (akorlar) |
+| 29 | Passacaglia'da ne sabit? | Bas hattı (melodi) - *modern tanım* |
+| 30 | Chaconne'da ne sabit? | Armonik şema (akorlar) - *modern tanım* |
 
 ---
 
